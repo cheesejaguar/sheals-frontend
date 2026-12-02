@@ -1,5 +1,5 @@
 # Use the official Nginx image as the base image
-FROM nginx:stable-alpine
+FROM nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
 
 # Remove the default Nginx configuration
 RUN rm /etc/nginx/conf.d/default.conf
